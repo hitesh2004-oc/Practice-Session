@@ -15,12 +15,10 @@ interface P {
 interface Y1 {
  int sum(int a, int b);
 }
-
 //Functional interface to get string length
 interface Y2 {
  int stringLength(String s);
 }
-
 //Functional interface to check voting eligibility
 interface Y3 {
  boolean VoteEligible(int x);
@@ -37,13 +35,11 @@ class B {
  public static int add(int x, int y) {
      return x + y;
  }
-
  // Static method referenced by interface Y2
  public static int lengthOfName(String s1) {
      return s1.length();
  }
 }
-
 public class P2 {
 
  // Static method referenced using class name
