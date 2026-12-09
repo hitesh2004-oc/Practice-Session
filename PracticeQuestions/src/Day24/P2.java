@@ -10,6 +10,7 @@ public class P2 {
 		al.add(20);
 		al.add(30);
 		al.add(40);
+		al.add(50);
 		
 		Iterator i = al.iterator();
 		
