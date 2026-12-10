@@ -21,6 +21,7 @@ public class P1 {
 		catch(Exception e){
 			System.out.println(e);
 			}
+		
 	  //(2) Create Folder...[You Have to Referesh Main Package]
 	    File fd = new File("Data");
 	    boolean s1 = fd.mkdir(); //[Using mkdir Method]
@@ -30,7 +31,7 @@ public class P1 {
 	    // We use Try & Catch for Create File without Exception 
 	    try{
 			a1.createNewFile();
-		} catch (Exception e) {
+		} catch(Exception e) {
 			System.out.println(e);
 		}
 	  
