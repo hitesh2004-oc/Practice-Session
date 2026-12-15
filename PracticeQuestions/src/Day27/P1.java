@@ -70,6 +70,5 @@ public class P1 {
 		 ts.add("rahul");
 		 ts.add("vinod");
 		 System.out.println(ts);
-		 
 	}
 }
