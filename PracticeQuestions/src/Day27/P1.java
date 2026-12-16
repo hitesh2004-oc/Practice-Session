@@ -9,7 +9,6 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 import java.util.TreeSet;
-
 //------ Collection Framework -------//
 public class P1 {
 	public static void main(String[] args) {
@@ -62,7 +61,7 @@ public class P1 {
 		 lhs.add("rahul");
 		 lhs.add("vinod");
 		 System.out.println(lhs);
-		 
+
 		 // TreeSet // Order in Numbers
 		 Set<String> ts = new TreeSet<>(); // Alphabetic Order or Ascending Order 
 		 ts.add("hitesh");
